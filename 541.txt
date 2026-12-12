@@ -1,6 +1,6 @@
 #profile-update-interval: 1
 #profile-title: WL SUB
-#announce: БС/ЧС | Сервера для Белых Списков использовать только при белых списках!
+#announce: WL SUB | Обновленно 12.12.2026 15:50
 #support-url: https://t.me/wlsubrus
 #subscription-userinfo: upload=0; download=0; total=16492674416640; expire=1950566400
 #hide-settings: 1
