@@ -3,7 +3,7 @@
 #announce: WL SUB | Обновленно 12.12.2026 15:50
 #support-url: https://t.me/wlsubrus
 #subscription-userinfo: upload=0; download=0; total=0;
-#hide-settings: 1
+#hide-settings: 0
 [
   {
     "remarks": "Финляндия",
